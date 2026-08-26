@@ -1,2 +1,2 @@
-# thunderbolt
+# package-manager
 uhh this is a package manager made for my lfs distro i do not know what im doing at all i suck at computers ...
